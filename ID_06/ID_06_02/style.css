@@ -1,0 +1,35 @@
+body {
+    margin: 0px;
+}
+header {
+    background-color: #ffe6ed;
+    height: 100px;
+}
+main {
+    background-color: #c3f2ff;
+    height: 100vh;
+}
+footer {
+    background-color: #b8e0af;
+    height: 50px;
+}
+header, main, footer {
+    padding: 20px;
+}
+nav {
+    text-align: right;
+}
+li {
+    list-style: none;
+    display: inline;
+    margin: 20px;
+}
+.copyright {
+    text-align: center;
+}
+img {
+    float: right;
+}
+.clear {
+    clear: both;
+}

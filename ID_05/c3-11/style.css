@@ -1,0 +1,15 @@
+div {
+    background: #0bd;
+    width: 500px;
+    width: auto;
+    height: 300px;
+
+    margin: 10px 20px 30px 40px;
+    padding: 10px 20px 30px 40px;
+}
+
+h2 {
+    border-left: 10px solid black;
+    border-bottom: 1px solid black;
+    padding-left: 10px;
+}
